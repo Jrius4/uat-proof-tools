@@ -11,7 +11,7 @@ evidenceDir: evidence
 # `piper` must be on PATH. Switch to engine: say for the macOS built-in voice (list voices with `say -v '?'`).
 tts:
   engine: piper              # piper | say
-  piperModel: /Users/juliusjuniorkazibwe/piper-voices/en_US-lessac-medium.onnx
+  piperModel: ~/piper-voices/en_GB-alba-medium.onnx
   voice: Samantha            # say only
   rate: 165                  # say only: words per minute; 150-175 is easy to follow
 
